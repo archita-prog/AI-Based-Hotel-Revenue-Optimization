@@ -234,3 +234,19 @@ The application will open in your browser.
 RevenueIQ demonstrates how machine learning, time-series feature engineering, scenario-based pricing, and interactive analytics can be combined into a practical hotel revenue decision-support prototype.
 
 The goal is to help hotel operators explore demand patterns and evaluate pricing decisions using data rather than relying exclusively on static reports or intuition.
+
+## Sample Output
+
+<img width="1877" height="712" alt="image" src="https://github.com/user-attachments/assets/5e173362-75f8-425c-8b72-9063feb22aeb" />
+<img width="1622" height="395" alt="image" src="https://github.com/user-attachments/assets/18687ee2-e1f9-4673-9ac9-ee6cdd677722" />
+<img width="1790" height="705" alt="image" src="https://github.com/user-attachments/assets/677efaca-f2a1-4920-9b29-0e7fce9a84cb" />
+<img width="1823" height="642" alt="image" src="https://github.com/user-attachments/assets/1bdb7ee7-b71b-4d97-b0db-8df09cf757be" />
+<img width="1832" height="671" alt="image" src="https://github.com/user-attachments/assets/c93a288b-e749-4b9d-bbdf-1fac82fd99bf" />
+<img width="1845" height="801" alt="image" src="https://github.com/user-attachments/assets/faf305f5-d6e0-4f91-9778-0b8a969528d3" />
+
+
+
+
+
+
+
